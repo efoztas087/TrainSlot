@@ -2,13 +2,13 @@ import "@/styles/globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "TrainSlot",
-  description: "Lean booking & credits SaaS for personal trainers"
+  title: "MotoFix | Motorzaak & Werkplaats",
+  description: "MotoFix verkoopt motoraccessoires en verzorgt onderhoud en reparaties met online afspraak en iDEAL betaling."
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="nl">
       <body>{children}</body>
     </html>
   );
